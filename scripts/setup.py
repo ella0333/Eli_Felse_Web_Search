@@ -106,7 +106,6 @@ def write_env_key(api_key: str) -> None:
 # ── Main wizard ─────────────────────────────────────────────────────────────
 
 def main():
-    say("Web Search setup - one key, then you're running.")
     say("Tavily has a free tier: 1,000 API credits a month, no credit card.")
     say("Grab a key at https://www.tavily.com/ and paste it below.")
     say("")
